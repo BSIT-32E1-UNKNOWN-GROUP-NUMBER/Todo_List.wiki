@@ -1,8 +1,8 @@
 
-Todo List Application Enhancement Proposal
-Submitted by: [Your Name]
-Contact Information: [Your Contact Information]
-Date: [Date]
+# Todo List Application Enhancement Proposal
+### Submitted by: Rogel Gerodiaz
+### Contact Information: 1169-21@itmlyceumalabang.onmicrosoft.com
+### Date: 4/3/2024
 
 # Executive Summary
 The current process of creating user accounts in our Todo List application is encountering errors due to method overloading in the UserController. This proposal aims to refactor the code to ensure each method has a unique name or set of parameter types. Additionally, implementing a robust session management system during account creation will address the issue of improper user session handling. This enhancement will result in a smoother user experience, potentially increasing user adoption.
